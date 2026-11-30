@@ -14,7 +14,14 @@ const imgs = {
         'Luciana comunion/5.jpg',
         'Luciana comunion/6.jpg',
         'Luciana comunion/7.jpg',
-        'Luciana comunion/8.jpg'
+        'Luciana comunion/8.jpg',
+        'Luciana comunion/9.jpg',
+        'Luciana comunion/10.jpg',
+        'Luciana comunion/11.jpg',
+        'Luciana comunion/12.jpg',
+        'Luciana comunion/13.jpg',
+        'Luciana comunion/14.jpg',
+        'Luciana comunion/15.jpg'
     ],
 
     quince: [
