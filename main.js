@@ -3,15 +3,18 @@
    1. IMÁGENES DE LAS GALERÍAS
 ========================================== */
 
+
 const imgs = {
 
     luciana: [
-        'https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1200&q=85',
-        'https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=85',
-        'https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85',
-        'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=900&q=85',
-        'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85',
-        'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85'
+        'Luciana comunion/1.jpg',
+        'Luciana comunion/2.jpg',
+        'Luciana comunion/3.jpg',
+        'Luciana comunion/4.jpg',
+        'Luciana comunion/5.jpg',
+        'Luciana comunion/6.jpg',
+        'Luciana comunion/7.jpg',
+        'Luciana comunion/8.jpg'
     ],
 
     quince: [
