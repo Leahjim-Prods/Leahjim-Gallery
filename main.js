@@ -49,7 +49,7 @@ const imgs = {
        "fotografias/01/11.jpg"
    ];
 
-
+   // FOTOGRAFÍAS DE JEFRY Y MARICRUZ
    const fotosJeffryMaricruz = [
        "Boda/Jeffry y maricruz/1.jpg",
        "Boda/Jeffry y maricruz/2.jpg",
