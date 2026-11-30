@@ -7,21 +7,21 @@
 const imgs = {
 
     luciana: [
-        'Luciana comunion/1.jpg',
-        'Luciana comunion/2.jpg',
-        'Luciana comunion/3.jpg',
-        'Luciana comunion/4.jpg',
-        'Luciana comunion/5.jpg',
-        'Luciana comunion/6.jpg',
-        'Luciana comunion/7.jpg',
-        'Luciana comunion/8.jpg',
-        'Luciana comunion/9.jpg',
-        'Luciana comunion/10.jpg',
-        'Luciana comunion/11.jpg',
-        'Luciana comunion/12.jpg',
-        'Luciana comunion/13.jpg',
-        'Luciana comunion/14.jpg',
-        'Luciana comunion/15.jpg'
+        'Luciana Comunion/1.jpg',
+        'Luciana Comunion/2.jpg',
+        'Luciana Comunion/3.jpg',
+        'Luciana Comunion/4.jpg',
+        'Luciana Comunion/5.jpg',
+        'Luciana Comunion/6.jpg',
+        'Luciana Comunion/7.jpg',
+        'Luciana Comunion/8.jpg',
+        'Luciana Comunion/9.jpg',
+        'Luciana Comunion/10.jpg',
+        'Luciana Comunion/11.jpg',
+        'Luciana Comunion/12.jpg',
+        'Luciana Comunion/13.jpg',
+        'Luciana Comunion/14.jpg',
+        'Luciana Comunion/15.jpg'
     ],
 
     quince: [
