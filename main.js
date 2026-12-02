@@ -181,18 +181,20 @@ const events = [
       },
 
 
-    {
-        id: 'boda-sofia',
-        cat: 'bodas',
-        title: 'Sofía & Carlos',
-        client: 'Sofía y Carlos',
-        date: '2026',
-        type: 'Matrimonio',
-        cover: imgs.boda[2],
-        desc: 'Una celebración elegante, cercana y llena de momentos espontáneos.',
-        photos: imgs.boda.slice().reverse(),
-        private: true
-    }
+
+      {
+          id: 'boda-sofia',
+          cat: 'bodas',
+          title: 'Sofía & Carlos',
+          client: 'Sofía y Carlos',
+          date: '2026',
+          type: 'Matrimonio',
+          cover: imgs.boda[2],
+          desc: 'Una celebración elegante, cercana y llena de momentos espontáneos.',
+          photos: imgs.boda.slice().reverse(),
+          private: true
+      }
+
 
 ];
 
