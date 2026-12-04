@@ -62,6 +62,21 @@ const imgs = {
        "fotografias/01/11.jpg"
    ];
 
+   // FOTOGRAFÍAS DE ALEXANDER
+   const fotosAlexander = [
+       "Alexander Bautizo/1.jpg",
+       "Alexander Bautizo/2.jpg",
+       "Alexander Bautizo/3.jpg",
+       "Alexander Bautizo/4.jpg",
+       "Alexander Bautizo/5.jpg",
+       "Alexander Bautizo/6.jpg",
+       "Alexander Bautizo/7.jpg",
+       "Alexander Bautizo/8.jpg",
+       "Alexander Bautizo/9.jpg",
+       "Alexander Bautizo/10.jpg",
+       "Alexander Bautizo/11.jpg"
+   ];
+
    // FOTOGRAFÍAS DE JEFRY Y MARICRUZ
    const fotosJeffryMaricruz = [
        "Boda/Jeffry y maricruz/1.jpg",
@@ -135,18 +150,21 @@ const events = [
         private: true
     },
 
-    {
-        id: 'bautizo-demo',
-        cat: 'bautizos',
-        title: 'Un día para recordar',
-        client: 'Galería de muestra',
-        date: '2026',
-        type: 'Bautizo',
-        cover: imgs.luciana[1],
-        desc: 'Una selección de instantes familiares y detalles de una celebración especial.',
-        photos: imgs.luciana,
-        private: false
-    },
+   {
+       id: 'bautizo-demo',
+       cat: 'bautizos',
+       title: 'Bautizo de Alexander',
+       client: 'Familia de Alexander',
+       date: '2026',
+       type: 'Bautizo',
+   
+       cover: fotosAlexander[0],
+   
+       desc: 'Una celebración llena de fe, amor y momentos especiales junto a Alexander y su familia.',
+   
+       photos: fotosAlexander,
+       private: false
+   },
 
     {
         id: 'quince-demo',
