@@ -170,7 +170,7 @@ const events = [
         cover: fotosLeah[3],
         desc: 'Un día lleno de color, juegos y alegría para celebrar el primer año de Leah Fernanda.',
         photos: fotosLeah,
-        private: true
+        private: false
     },
 
    {
