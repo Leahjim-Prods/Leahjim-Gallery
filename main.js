@@ -214,14 +214,18 @@ const events = [
       {
           id: 'boda-sofia',
           cat: 'bodas',
-          title: 'Sofía & Carlos',
-          client: 'Sofía y Carlos',
+          title: 'Richard & Paola',
+          client: 'Richard y Paola',
           date: '2026',
           type: 'Matrimonio',
+      
           cover: imgs.boda[2],
-          desc: 'Una celebración elegante, cercana y llena de momentos espontáneos.',
+      
+          desc: 'Una historia de amor, complicidad y emociones. Un día inolvidable contado a través de imágenes.',
+      
           photos: imgs.boda.slice().reverse(),
-          private: true
+      
+          private: false
       }
 
 
