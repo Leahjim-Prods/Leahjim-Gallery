@@ -1769,3 +1769,53 @@ body {
         bottom: 22px;
     }
 }
+
+
+
+/* ==========================================
+   23. GALERÍA MASONRY — ESTILO PIXIESET
+   Fotografías sin recortes
+========================================== */
+
+.gallery-grid {
+    display: block !important;
+    column-count: 3;
+    column-gap: 12px;
+    width: 100%;
+}
+
+.gallery-grid img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+
+    margin: 0 0 12px;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+
+    background: #f4f4f4;
+    transition: filter .3s ease;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .gallery-grid {
+        column-count: 2;
+        column-gap: 10px;
+    }
+}
+
+/* MÓVILES */
+@media (max-width: 560px) {
+    .gallery-grid {
+        column-count: 2;
+        column-gap: 7px;
+    }
+
+    .gallery-grid img {
+        margin-bottom: 7px;
+    }
+}
