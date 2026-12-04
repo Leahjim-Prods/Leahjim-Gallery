@@ -91,6 +91,29 @@ const imgs = {
        "Boda/Jeffry y maricruz/10.jpg"
    ];
 
+   // FOTOGRAFÍAS DE RICHARD Y PAOLA
+   const fotosRichardPaola = [
+       "Richard y Paola/1.jpg",
+       "Richard y Paola/2.jpg",
+       "Richard y Paola/3.jpg",
+       "Richard y Paola/4.jpg",
+       "Richard y Paola/5.jpg",
+       "Richard y Paola/6.jpg",
+       "Richard y Paola/7.jpg",
+       "Richard y Paola/8.jpg",
+       "Richard y Paola/9.jpg",
+       "Richard y Paola/10.jpg",
+       "Richard y Paola/11.jpg",
+       "Richard y Paola/12.jpg",
+       "Richard y Paola/13.jpg",
+       "Richard y Paola/14.jpg",
+       "Richard y Paola/15.jpg",
+       "Richard y Paola/16.jpg",
+       "Richard y Paola/17.jpg",
+       "Richard y Paola/18.jpg",
+       "Richard y Paola/19.jpg"
+   ];
+
 /* ==========================================
    2. INFORMACIÓN DE LAS CATEGORÍAS
 ========================================== */
@@ -212,19 +235,18 @@ const events = [
 
 
       {
-          id: 'boda-sofia',
+          id: 'boda-richard-paola',
           cat: 'bodas',
           title: 'Richard & Paola',
           client: 'Richard y Paola',
           date: '2026',
           type: 'Matrimonio',
       
-          cover: imgs.boda[2],
+          cover: fotosRichardPaola[0],
       
           desc: 'Una historia de amor, complicidad y emociones. Un día inolvidable contado a través de imágenes.',
       
-          photos: imgs.boda.slice().reverse(),
-      
+          photos: fotosRichardPaola,
           private: false
       }
 
